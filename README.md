@@ -1,6 +1,6 @@
 # CampaignFlow AI
 
-Marketing campaign automation and analytics demo for an entry-level software engineering / marketing operations portfolio.
+Marketing campaign automation and analytics demo for an   marketing operations portfolio.
 
 ## What works
 Customer seed, CSV import, consent management, SQL segmentation, draft creation, personalized Jinja2 email preview, deterministic A/B allocation, simulated campaign execution, schedule, analytics, statistical test, CSV export for Power BI, optional LLM drafting and SendGrid sandbox validation. Local Docker uses PostgreSQL, Redis, Celery and Celery Beat; optional Kafka mirrors simulated events. Free cloud mode uses inline execution and manual due processing.
