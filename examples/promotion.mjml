@@ -1,0 +1,1 @@
+<mjml><mj-body background-color="#f1f5f9"><mj-section background-color="#ffffff"><mj-column><mj-text font-size="22px" color="#146e63">{{ subject }}</mj-text><mj-text>Hello {{ name }},</mj-text><mj-text>{{ body }}</mj-text><mj-text color="#64748b" font-size="12px">Simulation preview only.</mj-text></mj-column></mj-section></mj-body></mjml>

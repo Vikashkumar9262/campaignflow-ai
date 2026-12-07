@@ -1,0 +1,4 @@
+name,email,city,spend,consent
+Demo Alice,alice@example.test,Pune,4500,true
+Demo Bob,bob@example.test,Bengaluru,9000,true
+Demo Charlie,charlie@example.test,Pune,1000,false
